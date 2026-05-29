@@ -1,0 +1,151 @@
+
+> nexus-backend@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.11[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+(node:2334468) Warning: SECURITY WARNING: The SSL modes 'prefer', 'require', and 'verify-ca' are treated as aliases for 'verify-full'.
+In the next major version (pg-connection-string v3.0.0 and pg v9.0.0), these modes will adopt standard libpq semantics, which have weaker security guarantees.
+
+To prepare for this change:
+- If you want the current behavior, explicitly use 'sslmode=verify-full'
+- If you want libpq compatibility now, use 'uselibpqcompat=true&sslmode=require'
+
+See https://www.postgresql.org/docs/current/libpq-ssl.html for libpq SSL mode definitions.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2334468) Warning: `--localstorage-file` was provided without a valid path
+Nexus backend server running on port 5001
+Connected to Neon PostgreSQL Successfully
+Initializing database tables if they do not exist...
+[DB Query] executed in 51ms | rows: null
+[DB Query] executed in 50ms | rows: null
+[DB Query] executed in 50ms | rows: null
+Database tables successfully initialized.
+[DB Query] executed in 578ms | rows: null
+[DB Query] executed in 90ms | rows: 0
+[DB Query] executed in 66ms | rows: 1
+[DB Query] executed in 63ms | rows: null
+[DB Query] executed in 548ms | rows: 1
+[DB Query] executed in 172ms | rows: 1
+[DB Query] executed in 495ms | rows: null
+[DB Query] executed in 65ms | rows: 1
+[DB Query] executed in 63ms | rows: 1
+[DB Query] executed in 365ms | rows: null
+[DB Query] executed in 49ms | rows: 0
+[DB Query] executed in 50ms | rows: 1
+[DB Query] executed in 49ms | rows: null
+[DB Query] executed in 49ms | rows: 0
+[DB Query] executed in 51ms | rows: 1
+[DB Query] executed in 50ms | rows: null
+[DB Query] executed in 49ms | rows: 1
+[DB Query] executed in 49ms | rows: null
+[DB Query] executed in 49ms | rows: 1
+[DB Query] executed in 52ms | rows: 1
+[DB Query] executed in 49ms | rows: null
+[DB Query] executed in 50ms | rows: 0
+[DB Query] executed in 51ms | rows: 1
+[DB Query] executed in 49ms | rows: null
+[DB Query] executed in 49ms | rows: 1
+[DB Query] executed in 57ms | rows: null
+[DB Query] executed in 49ms | rows: 1
+[DB Query] executed in 49ms | rows: null
+[DB Query] executed in 49ms | rows: 1
+[DB Query] executed in 56ms | rows: 1
+[DB Query] executed in 383ms | rows: null
+[DB Query] executed in 52ms | rows: 0
+[DB Query] executed in 55ms | rows: 1
+[DB Query] executed in 53ms | rows: null
+[DB Query] executed in 56ms | rows: 1
+[DB Query] executed in 53ms | rows: 1
+[DB Query] executed in 52ms | rows: null
+[DB Query] executed in 53ms | rows: 0
+[DB Query] executed in 52ms | rows: null
+[DB Query] executed in 52ms | rows: 1
+[DB Query] executed in 52ms | rows: 1
+[DB Query] executed in 52ms | rows: null
+[DB Query] executed in 52ms | rows: 1
+[DB Query] executed in 53ms | rows: 1
+[DB Query] executed in 51ms | rows: null
+[DB Query] executed in 56ms | rows: 0
+[DB Query] executed in 53ms | rows: null
+[DB Query] executed in 52ms | rows: null
+[DB Query] executed in 52ms | rows: null
+[DB Query] executed in 53ms | rows: null
+[DB Query] executed in 52ms | rows: 0
+[DB Query] executed in 55ms | rows: 1
+[DB Query] executed in 53ms | rows: null
+[DB Query] executed in 53ms | rows: 1
+[DB Query] executed in 54ms | rows: 1
+[DB Query] executed in 53ms | rows: null
+[DB Query] executed in 53ms | rows: 0
+[DB Query] executed in 106ms | rows: 0
+[DB Query] executed in 61ms | rows: 1
+[DB Query] executed in 53ms | rows: 1
+[DB Query] executed in 55ms | rows: 1
+[DB Query] executed in 53ms | rows: 1
+[DB Query] executed in 361ms | rows: 1
+[DB Query] executed in 51ms | rows: 1
+[DB Query] executed in 367ms | rows: null
+[DB Query] executed in 50ms | rows: 1
+[DB Query] executed in 52ms | rows: 1
+[DB Query] executed in 52ms | rows: null
+[DB Query] executed in 52ms | rows: 0
+[DB Query] executed in 50ms | rows: null
+[DB Query] executed in 53ms | rows: 1
+[DB Query] executed in 51ms | rows: 1
+[DB Query] executed in 343ms | rows: 1
+[DB Query] executed in 354ms | rows: null
+[DB Query] executed in 50ms | rows: 1
+[DB Query] executed in 51ms | rows: 1
+[DB Query] executed in 50ms | rows: null
+[DB Query] executed in 49ms | rows: 1
+[DB Query] executed in 49ms | rows: null
+[DB Query] executed in 49ms | rows: 0
+[DB Query] executed in 49ms | rows: null
+[DB Query] executed in 51ms | rows: 1
+[DB Query] executed in 51ms | rows: 1
+[DB Query] executed in 51ms | rows: null
+[DB Query] executed in 51ms | rows: 0
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+(node:2335798) Warning: SECURITY WARNING: The SSL modes 'prefer', 'require', and 'verify-ca' are treated as aliases for 'verify-full'.
+In the next major version (pg-connection-string v3.0.0 and pg v9.0.0), these modes will adopt standard libpq semantics, which have weaker security guarantees.
+
+To prepare for this change:
+- If you want the current behavior, explicitly use 'sslmode=verify-full'
+- If you want libpq compatibility now, use 'uselibpqcompat=true&sslmode=require'
+
+See https://www.postgresql.org/docs/current/libpq-ssl.html for libpq SSL mode definitions.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2335798) Warning: `--localstorage-file` was provided without a valid path
+Nexus backend server running on port 5001
+Connected to Neon PostgreSQL Successfully
+Initializing database tables if they do not exist...
+[DB Query] executed in 63ms | rows: null
+[DB Query] executed in 61ms | rows: null
+[DB Query] executed in 60ms | rows: null
+Database tables successfully initialized.
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+(node:2335839) Warning: SECURITY WARNING: The SSL modes 'prefer', 'require', and 'verify-ca' are treated as aliases for 'verify-full'.
+In the next major version (pg-connection-string v3.0.0 and pg v9.0.0), these modes will adopt standard libpq semantics, which have weaker security guarantees.
+
+To prepare for this change:
+- If you want the current behavior, explicitly use 'sslmode=verify-full'
+- If you want libpq compatibility now, use 'uselibpqcompat=true&sslmode=require'
+
+See https://www.postgresql.org/docs/current/libpq-ssl.html for libpq SSL mode definitions.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2335839) Warning: `--localstorage-file` was provided without a valid path
+Nexus backend server running on port 5001
+Connected to Neon PostgreSQL Successfully
+Initializing database tables if they do not exist...
+[DB Query] executed in 55ms | rows: null
+[DB Query] executed in 52ms | rows: null
+[DB Query] executed in 53ms | rows: null
+Database tables successfully initialized.
